@@ -77,7 +77,6 @@ public class HyperCeilerTabActivity extends NaviBaseActivity
         if (isNeedGrayView) {
             applyGrayScaleFilter();
         }
-        HolidayHelper.init(this);
         LanguageHelper.init(this);
         PermissionUtils.init(this);
         super.onCreate(savedInstanceState);
